@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="IRON PULSE Fitness Studio — Push your limits. Train harder. Become unstoppable. Book a class today." />
+  <meta name="keywords" content="fitness studio, gym, classes, strength training, HIIT, yoga, boxing, iron pulse" />
+  <meta name="author" content="IRON PULSE Fitness Studio" />
+  <meta property="og:title" content="IRON PULSE — Fitness Studio" />
+  <meta property="og:description" content="Push your limits. Train harder. Become unstoppable. Book a class today at IRON PULSE." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#00ff66" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='10' fill='%230a0a0a'/><text y='.9em' font-size='80' x='10'>⚡</text></svg>" />
+  <title>IRON PULSE — Fitness Studio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#" class="nav__logo">
+        <span class="nav__logo-icon">⚡</span>
+        IRON<span class="accent">PULSE</span>
+      </a>
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#classes" class="nav__link">Classes</a></li>
+        <li><a href="#pricing" class="nav__link">Pricing</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+        <li><a href="#contact" class="nav__link nav__link--cta">Book Now</a></li>
+      </ul>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+      <div class="hero__bg">
+        <div class="hero__grid"></div>
+        <div class="hero__glow hero__glow--1"></div>
+        <div class="hero__glow hero__glow--2"></div>
+      </div>
+      <div class="container hero__content">
+        <div class="hero__badge">
+          <span class="badge-dot"></span>
+          Now Enrolling — Spring 2026 Classes
+        </div>
+        <h1 class="hero__title">
+          PUSH YOUR<br />
+          <span class="accent hero__title--big">LIMITS.</span>
+        </h1>
+        <p class="hero__subtitle">
+          Elite training. Expert coaches. Real results. IRON PULSE is where ordinary people become extraordinary athletes.
+        </p>
+        <div class="hero__actions">
+          <a href="#contact" class="btn btn--primary">
+            <span>Book a Class</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#classes" class="btn btn--ghost">Explore Classes</a>
+        </div>
+        <div class="hero__stats">
+          <div class="stat">
+            <span class="stat__number">500<span class="accent">+</span></span>
+            <span class="stat__label">Active Members</span>
+          </div>
+          <div class="stat__divider"></div>
+          <div class="stat">
+            <span class="stat__number">20<span class="accent">+</span></span>
+            <span class="stat__label">Classes Weekly</span>
+          </div>
+          <div class="stat__divider"></div>
+          <div class="stat">
+            <span class="stat__number">8<span class="accent">+</span></span>
+            <span class="stat__label">Expert Coaches</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__scroll-indicator">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- CLASSES SECTION -->
+    <section class="classes section" id="classes">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">What We Offer</span>
+          <h2 class="section__title">Find Your <span class="accent">Class</span></h2>
+          <p class="section__subtitle">Four disciplines. One mission — to push you beyond what you thought possible.</p>
+        </div>
+        <div class="classes__grid">
+
+          <article class="class-card" data-index="0">
+            <div class="class-card__icon">
+              <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="4" y="28" width="8" height="8" rx="2" fill="currentColor"/>
+                <rect x="52" y="28" width="8" height="8" rx="2" fill="currentColor"/>
+                <rect x="12" y="22" width="6" height="20" rx="2" fill="currentColor"/>
+                <rect x="46" y="22" width="6" height="20" rx="2" fill="currentColor"/>
+                <rect x="18" y="30" width="28" height="4" rx="2" fill="currentColor"/>
+              </svg>
+            </div>
+            <div class="class-card__tag">Strength</div>
+            <h3 class="class-card__title">Power Lifting</h3>
+            <p class="class-card__desc">Build raw strength and muscle mass through structured barbell training. Perfect for all skill levels with progressive overload programming.</p>
+            <ul class="class-card__details">
+              <li><span class="detail-icon">⏱</span> 60 min</li>
+              <li><span class="detail-icon">👥</span> Max 12</li>
+              <li><span class="detail-icon">🔥</span> All Levels</li>
+            </ul>
+            <a href="#contact" class="class-card__link">Book Class <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          </article>
+
+          <article class="class-card" data-index="1">
+            <div class="class-card__icon">
+              <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="32" cy="14" r="6" fill="currentColor"/>
+                <path d="M20 28 C20 22 44 22 44 28 L46 50 H18 Z" fill="currentColor" opacity="0.8"/>
+                <path d="M18 30 L8 40 M46 30 L56 40" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+                <path d="M25 50 L22 60 M39 50 L42 60" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="class-card__tag">Cardio</div>
+            <h3 class="class-card__title">HIIT Blast</h3>
+            <p class="class-card__desc">High-intensity interval training that torches calories and boosts metabolism. Explosive circuits designed to maximize fat burn in minimum time.</p>
+            <ul class="class-card__details">
+              <li><span class="detail-icon">⏱</span> 45 min</li>
+              <li><span class="detail-icon">👥</span> Max 20</li>
+              <li><span class="detail-icon">🔥</span> Intermediate</li>
+            </ul>
+            <a href="#contact" class="class-card__link">Book Class <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          </article>
+
+          <article class="class-card" data-index="2">
+            <div class="class-card__icon">
+              <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="32" cy="10" r="5" fill="currentColor"/>
+                <path d="M32 18 L32 38" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                <path d="M32 28 L20 38" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                <path d="M32 28 L44 38" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                <path d="M32 38 L26 54 M32 38 L38 54" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                <path d="M16 24 C14 20 10 22 10 26 C10 30 14 32 16 30" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+                <path d="M48 24 C50 20 54 22 54 26 C54 30 50 32 48 30" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+              </svg>
+            </div>
+            <div class="class-card__tag">Mind & Body</div>
+            <h3 class="class-card__title">Flow Yoga</h3>
+            <p class="class-card__desc">Dynamic vinyasa flow combining breathwork, strength, and flexibility. Restore balance and build a resilient, injury-resistant body.</p>
+            <ul class="class-card__details">
+              <li><span class="detail-icon">⏱</span> 60 min</li>
+              <li><span class="detail-icon">👥</span> Max 15</li>
+              <li><span class="detail-icon">🔥</span> All Levels</li>
+            </ul>
+            <a href="#contact" class="class-card__link">Book Class <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          </article>
+
+          <article class="class-card" data-index="3">
+            <div class="class-card__icon">
+              <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="20" cy="10" r="5" fill="currentColor"/>
+                <circle cx="44" cy="10" r="5" fill="currentColor"/>
+                <path d="M14 20 L8 46 H20 L26 30 L38 30 L44 46 H56 L50 20" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                <path d="M20 20 C28 14 36 14 44 20" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none"/>
+                <path d="M26 30 L20 46 M38 30 L44 46" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="class-card__tag">Combat</div>
+            <h3 class="class-card__title">Boxing Fundamentals</h3>
+            <p class="class-card__desc">Learn authentic boxing technique while getting an incredible full-body workout. Improve coordination, speed, and mental toughness.</p>
+            <ul class="class-card__details">
+              <li><span class="detail-icon">⏱</span> 75 min</li>
+              <li><span class="detail-icon">👥</span> Max 16</li>
+              <li><span class="detail-icon">🔥</span> Beginner+</li>
+            </ul>
+            <a href="#contact" class="class-card__link">Book Class <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section class="pricing section" id="pricing">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">Simple Pricing</span>
+          <h2 class="section__title">Choose Your <span class="accent">Plan</span></h2>
+          <p class="section__subtitle">No hidden fees. No long-term contracts. Just results.</p>
+        </div>
+        <div class="pricing__grid">
+
+          <!-- STARTER -->
+          <div class="pricing-card">
+            <div class="pricing-card__header">
+              <span class="pricing-card__tier">Starter</span>
+              <div class="pricing-card__price">
+                <span class="price__currency">$</span>
+                <span class="price__amount">49</span>
+                <span class="price__period">/mo</span>
+              </div>
+              <p class="pricing-card__tagline">Perfect for getting started</p>
+            </div>
+            <ul class="pricing-card__features">
+              <li class="feature feature--included">
+                <span class="feature__icon">✓</span>
+                4 classes per month
+              </li>
+              <li class="feature feature--included">
+                <span class="feature__icon">✓</span>
+                Access to gym floor
+              </li>
+              <li class="feature feature--included">
+                <span class="feature__icon">✓</span>
+                Locker room access
+              </li>
+              <li class="feature feature--excluded">
+                <span class="feature__icon">✗</span>
+                Personal trainer sessions
+              </li>
+              <li class="feature feature--excluded">
+                <span class="feature__icon">✗</span>
+                Nutrition coaching
+              </li>
+              <li class="feature feature--excluded">
+                <span class="feature__icon">✗</span>
+                Priority class booking
+              </li>
+            </ul>
+            <a href="#contact" class="btn btn--outline btn--full">Get Started</a>
+          </div>
+
+          <!-- PRO (FEATURED) -->
+          <div class="pricing-card pricing-card--featured">
+            <div class="pricing-card__badge">Most Popular</div>
+            <div class="pricing-card__header">
+              <span class="pricing-card__tier">Pro</span>
+              <div class="pricing-card__price">
+                <span class="price__currency">$</span>
+                <span class="price__amount">99</span>
+                <span class="price__period">/mo</span>
+              </div>
+              <p class="pricing-card__tagline">For serious athletes</p>
+            </div>
+            <ul class="pricing-card__features">
+              <li class="feature feature--included">
+                <span class="feature__icon">✓</span>
+                Unlimited classes
+              </li>
+              <li class="feature feature--included">
+                <span class="feature__icon">✓</span>
+                Full gym access 24/7
+              </li>
+              <li class="feature feature--included">
+                <span class="feature__icon">✓</span>
+                Locker room + towel service
+              </li>
+              <li class="feature feature--included">
+                <span class="feature__icon">✓</span>
+                2 PT sessions/month
+              </li>
+              <li class="feature feature--excluded">
+                <span class="feature__icon">✗</span>
+                Nutrition coaching
+              </li>
+              <li class="feature feature--excluded">
+                <span class="feature__icon">✗</span>
+                Priority class booking
+              </li>
+            </ul>
+            <a href="#contact" class="btn btn--primary btn--full">Get Started</a>
+          </div>
+
+          <!-- ELITE -->
+          <div class="pricing-card">
+            <div class="pricing-card__header">
+              <span class="pricing-card__tier">Elite</span>
+              <div class="pricing-card__price">
+                <span class="price__currency">$</span>
+                <span class="price__amount">179</span>
+                <span class="price__period">/mo</span>
+              </div>
+              <p class="pricing-card__tagline">The complete package</p>
+            </div>
+            <ul class="pricing-card__features">
+              <li class="feature feature--included">
+                <span class="feature__icon">✓</span>
+                Unlimited classes
+              </li>
+              <li class="feature feature--included">
+                <span class="feature__icon">✓</span>
+                Full gym access 24/7
+              </li>
+              <li class="feature feature--included">
+                <span class="feature__icon">✓</span>
+                Premium locker + amenities
+              </li>
+              <li class="feature feature--included">
+                <span class="feature__icon">✓</span>
+                4 PT sessions/month
+              </li>
+              <li class="feature feature--included">
+                <span class="feature__icon">✓</span>
+                Nutrition coaching
+              </li>
+              <li class="feature feature--included">
+                <span class="feature__icon">✓</span>
+                Priority class booking
+              </li>
+            </ul>
+            <a href="#contact" class="btn btn--outline btn--full">Get Started</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / BOOKING SECTION -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="contact__wrapper">
+          <div class="contact__info">
+            <span class="section__tag">Get In Touch</span>
+            <h2 class="section__title">Book a <span class="accent">Class</span></h2>
+            <p class="contact__desc">Ready to start your journey? Fill out the form and our team will get back to you within 24 hours to confirm your first session — on us.</p>
+            <div class="contact__details">
+              <div class="contact__detail">
+                <span class="contact__detail-icon">📍</span>
+                <div>
+                  <strong>Location</strong>
+                  <p>123 Pulse Street, Irontown, CA 90210</p>
+                </div>
+              </div>
+              <div class="contact__detail">
+                <span class="contact__detail-icon">🕐</span>
+                <div>
+                  <strong>Hours</strong>
+                  <p>Mon–Fri: 5am–11pm · Sat–Sun: 7am–9pm</p>
+                </div>
+              </div>
+              <div class="contact__detail">
+                <span class="contact__detail-icon">📞</span>
+                <div>
+                  <strong>Phone</strong>
+                  <p>(555) 867-5309</p>
+                </div>
+              </div>
+              <div class="contact__detail">
+                <span class="contact__detail-icon">✉️</span>
+                <div>
+                  <strong>Email</strong>
+                  <p>hello@ironpulse.fit</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact__form" id="contactForm" novalidate>
+            <div class="form__row">
+              <div class="form__group">
+                <label for="firstName" class="form__label">First Name</label>
+                <input type="text" id="firstName" name="firstName" class="form__input" placeholder="Alex" required />
+                <span class="form__error" id="firstNameError"></span>
+              </div>
+              <div class="form__group">
+                <label for="lastName" class="form__label">Last Name</label>
+                <input type="text" id="lastName" name="lastName" class="form__input" placeholder="Johnson" required />
+                <span class="form__error" id="lastNameError"></span>
+              </div>
+            </div>
+            <div class="form__group">
+              <label for="email" class="form__label">Email Address</label>
+              <input type="email" id="email" name="email" class="form__input" placeholder="alex@example.com" required />
+              <span class="form__error" id="emailError"></span>
+            </div>
+            <div class="form__group">
+              <label for="phone" class="form__label">Phone Number</label>
+              <input type="tel" id="phone" name="phone" class="form__input" placeholder="(555) 000-0000" />
+            </div>
+            <div class="form__group">
+              <label for="classType" class="form__label">Interested Class</label>
+              <select id="classType" name="classType" class="form__input form__select" required>
+                <option value="" disabled selected>Select a class…</option>
+                <option value="powerlifting">Power Lifting</option>
+                <option value="hiit">HIIT Blast</option>
+                <option value="yoga">Flow Yoga</option>
+                <option value="boxing">Boxing Fundamentals</option>
+                <option value="trial">Free Trial Class</option>
+              </select>
+              <span class="form__error" id="classTypeError"></span>
+            </div>
+            <div class="form__group">
+              <label for="message" class="form__label">Message (Optional)</label>
+              <textarea id="message" name="message" class="form__input form__textarea" placeholder="Tell us about your fitness goals…" rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full btn--submit" id="submitBtn">
+              <span class="btn__text">Book My Class</span>
+              <span class="btn__loader" hidden>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="spinner"><circle cx="12" cy="12" r="10"/></svg>
+              </span>
+            </button>
+            <div class="form__success" id="formSuccess" hidden>
+              <span class="success__icon">✓</span>
+              <p>You're in! We'll be in touch within 24 hours to confirm your first class.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="#" class="nav__logo">
+            <span class="nav__logo-icon">⚡</span>
+            IRON<span class="accent">PULSE</span>
+          </a>
+          <p class="footer__tagline">Push your limits. Train harder.<br />Become unstoppable.</p>
+          <div class="footer__socials">
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Twitter/X">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4l16 16M4 20L20 4"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor" stroke="none"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer__links">
+          <div class="footer__col">
+            <h4 class="footer__col-title">Classes</h4>
+            <ul>
+              <li><a href="#classes">Power Lifting</a></li>
+              <li><a href="#classes">HIIT Blast</a></li>
+              <li><a href="#classes">Flow Yoga</a></li>
+              <li><a href="#classes">Boxing Fundamentals</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4 class="footer__col-title">Studio</h4>
+            <ul>
+              <li><a href="#pricing">Membership Plans</a></li>
+              <li><a href="#contact">Book a Class</a></li>
+              <li><a href="#">Our Coaches</a></li>
+              <li><a href="#">About Us</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4 class="footer__col-title">Support</h4>
+            <ul>
+              <li><a href="#">FAQ</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+              <li><a href="#contact">Contact Us</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 IRON PULSE Fitness Studio. All rights reserved.</p>
+        <p>Made with <span class="accent">⚡</span> in Irontown, CA</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
